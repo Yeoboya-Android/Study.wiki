@@ -20,8 +20,3 @@
    - 예시) coroutine/minseok.md
 - 각자 매주 스터디 내용은 PR 필수!
 - 코드리뷰가 필요한 경우 Repository를 생성해도됩니다.
-
----
-
-- [샘플 보러가기](Sample)
-- [스터디 공간으로 가기](https://github.com/Yeoboya-Android-Study/Study)
